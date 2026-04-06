@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "name": "iPhone 15 Pro 256G - 京东",
+      "url": "https://item.jd.com/100058300000.html",
+      "type": "price",
+      "last_hash": "",
+      "last_price": null,
+      "enabled": true
+    },
+    {
+      "name": "戴森吹风机HD15 - 京东",
+      "url": "https://item.jd.com/100012043.html",
+      "type": "price",
+      "last_hash": "cf5f238f",
+      "last_price": 9.0,
+      "enabled": true
+    },
+    {
+      "name": "茅台53度500ml - 京东",
+      "url": "https://item.jd.com/100009086393.html",
+      "type": "price",
+      "last_hash": "",
+      "last_price": null,
+      "enabled": true
+    }
+  ],
+  "telegram_bot_token": "8622839958:AAGjZ_pl7BQd70ll4UKrWknhjuNLHFGR9s8",
+  "telegram_chat_id": "7359669230"
+}

@@ -1,0 +1,26 @@
+[2026-04-06 00:25:00] === 优惠聚合Bot启动 ===
+[2026-04-06 00:25:00] [INFO] 已设置默认关键词: ['iPhone手机', '蓝牙耳机', '运动鞋', '面膜', '零食']
+[2026-04-06 00:25:00] [INFO] 搜索: iPhone手机
+[2026-04-06 00:25:00] [ERR] 1688 parse failed: Expecting value: line 3 column 1 (char 4)
+[2026-04-06 00:25:08] [INFO] 搜索: 蓝牙耳机
+[2026-04-06 00:25:09] [ERR] 1688 parse failed: Expecting value: line 3 column 1 (char 4)
+[2026-04-06 00:25:16] [INFO] 搜索: 运动鞋
+[2026-04-06 00:25:17] [ERR] 1688 parse failed: Expecting value: line 3 column 1 (char 4)
+[2026-04-06 00:25:24] [INFO] 搜索: 面膜
+[2026-04-06 00:25:25] [ERR] 1688 parse failed: Expecting value: line 3 column 1 (char 4)
+[2026-04-06 00:25:33] [INFO] 搜索: 零食
+[2026-04-06 00:25:33] [ERR] 1688 parse failed: Expecting value: line 3 column 1 (char 4)
+[2026-04-06 00:25:39] [INFO] 共找到 0 条优惠
+[2026-04-06 00:25:39] === 完成，新增发送 0 条 ===
+[2026-04-06 00:26:20] === 优惠聚合Bot启动 ===
+[2026-04-06 00:26:20] [*] 搜索: iPhone手机
+[2026-04-06 00:26:32] [ERR] get https://search.zdm.com/?keyword=iPhone%E6%89%8B%E6: HTTPSConnectionPool(host='search.zdm.com', port=44
+[2026-04-06 00:26:35] [*] 搜索: 蓝牙耳机
+[2026-04-06 00:26:45] [ERR] get https://search.zdm.com/?keyword=%E8%93%9D%E7%89%99: HTTPSConnectionPool(host='search.zdm.com', port=44
+[2026-04-06 00:26:46] [*] 搜索: 运动鞋
+[2026-04-06 00:26:57] [ERR] get https://search.zdm.com/?keyword=%E8%BF%90%E5%8A%A8: HTTPSConnectionPool(host='search.zdm.com', port=44
+[2026-04-06 00:26:59] [*] 搜索: 面膜
+[2026-04-06 00:27:11] [ERR] get https://search.zdm.com/?keyword=%E9%9D%A2%E8%86%9C: HTTPSConnectionPool(host='search.zdm.com', port=44
+[2026-04-06 00:27:12] [*] 搜索: 零食
+[2026-04-06 00:27:23] [ERR] get https://search.zdm.com/?keyword=%E9%9B%B6%E9%A3%9F: HTTPSConnectionPool(host='search.zdm.com', port=44
+[2026-04-06 00:27:25] === 完成，新增0条 ===
